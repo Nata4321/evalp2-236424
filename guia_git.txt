@@ -1,0 +1,6 @@
+git init
+git branch -M main
+git add .
+git commit -m "Commit inicial"
+git remote add origin https://github.com/RentAuto/evalp2-227324
+git push -u origin main
